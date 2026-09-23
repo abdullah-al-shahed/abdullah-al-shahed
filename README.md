@@ -12,7 +12,7 @@ A dedicated learner and developer currently focusing on **Web & Software Develop
 
 ### 🛠️ Tech Stack & Skills
 - **Frontend Development:** HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), TypeScript, React, Vite
-- **Mobile & App Development:** Android, Java / Kotlin
+- **Mobile & App Development:** Android, Java
 - **Version Control & Tools:** Git, GitHub, VS Code, Netlify
 
 ---
