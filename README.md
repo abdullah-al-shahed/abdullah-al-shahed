@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Md Abdullah Al Shahed 👋
 
-<!--
-**abdullah-al-shahed/abdullah-al-shahed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A dedicated learner and developer currently focusing on **Web & Software Development**, building modern web applications and mobile apps.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Project / App
+- **DocFuse (Play Store):** [Download on Google Play](https://play.google.com/store/apps/details?id=com.shahed.docfuse&hl=en)
+  - An Android app designed to simplify and optimize document management.
+
+---
+
+### 🛠️ Tech Stack & Skills
+- **Frontend Development:** HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), TypeScript, React, Vite
+- **Mobile & App Development:** Android, Java / Kotlin
+- **Version Control & Tools:** Git, GitHub, VS Code, Netlify
+
+---
+
+### 🌱 Currently Learning & Exploring
+- **Web & Software Development** (Full Stack Development)
+- React Ecosystem & Modern Web Technologies
+
+---
+
+### 📫 Connect with Me
+- **Email:** [alshahed6951@gmail.com](mailto:alshahed6951@gmail.com)
+- **LinkedIn:** [Md Abdullah Al Shahed](https://www.linkedin.com/in/md-abdullah-al-shahed-b9532a339/)
+- **Facebook:** [Abdullah Al Shahed](https://www.facebook.com/abdullahalshahed.programmer/)
+
+---
+
+<p align="center">
+  <i>"Continuously learning and building useful software for the real world!"</i>
+</p>
