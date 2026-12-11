@@ -1,109 +1,177 @@
 <div align="center">
 
-# Hi, I'm Shahed 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=200&section=header&text=Abdullah%20Al%20Shahed&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Chattogram%2C%20Bangladesh&descAlignY=60&descSize=16" width="100%" alt="Abdullah Al Shahed Banner" />
 
-### Junior Full Stack Developer · Chattogram, Bangladesh
+### Building ideas into functional web applications.
 
-I build full-stack web applications with **JavaScript, React, Next.js, Node.js, and MongoDB**, and I care about clean architecture, readable code, and interfaces that feel finished.
+I build modern, responsive web applications using JavaScript, React, Next.js and Node.js. I enjoy solving problems, exploring new technologies, and writing clean, maintainable code.
 
-<br />
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abdullahalshahed.vercel.app-9DB8FF?style=for-the-badge&logo=vercel&logoColor=black)](https://abdullahalshahed.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-abdullah-al-shahed/)
-[![Email](https://img.shields.io/badge/Email-alshahed.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alshahed.dev@gmail.com)
+<a href="https://abdullahalshahed.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/md-abdullah-al-shahed/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="mailto:alshahed.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-![Open to work](https://img.shields.io/badge/Status-Open%20to%20work-2ea043?style=flat-square)
-![Location](https://img.shields.io/badge/Location-Chattogram%2C%20Bangladesh-30363d?style=flat-square)
+<br/>
+
+<img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20Developer%20Opportunities-22C55E?style=flat-square" alt="Open to Work" />
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+## `$ whoami`
 
-- 🎓 Diploma in Engineering (Power Technology), Chattogram Polytechnic Institute, 2025
-- 🚀 Now focused on **full-stack web development** with the JavaScript ecosystem
-- 📱 I also build Android apps, and my app **DocFuse** is live on Google Play
-- 🧠 I learn by building: every project below is deployed and has public code
-- 🎯 Looking for a junior full-stack or frontend role where I can ship real features and grow with a team
+- 🎓 Diploma in Engineering — Chattogram Polytechnic Institute, 2025.
+- 💻 Full Stack Developer focused on the JavaScript ecosystem.
+- 🚀 Interested in building scalable applications and intuitive user experiences.
+- 🌱 Currently exploring TypeScript, software testing and system design.
+- 🎯 Looking for an opportunity to contribute to real-world products and grow with a development team.
 
-```js
-const shahed = {
-  role: "Junior Full Stack Developer",
-  stack: ["React", "Next.js", "Node.js", "Express", "MongoDB"],
-  currentlyLearning: ["TypeScript", "Testing", "System design basics"],
-  openToWork: true,
-};
-```
-
----
-
-## 🛠️ Tech stack
+## `$ tech-stack`
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+<p><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite" alt="Frontend Tech Stack" /></p>
 
-**Backend & database**
+**Backend & Database**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend and Database Tech Stack" /></p>
 
-**Mobile & tools**
+**Other Technologies**
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Better%20Auth-Authentication-111827?style=flat-square" alt="Better Auth" />
+  <img src="https://img.shields.io/badge/Stripe-Payments-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+  <img src="https://img.shields.io/badge/REST%20API-Integration-0EA5E9?style=flat-square" alt="REST API" />
+</p>
 
 ---
 
-## 🚀 Featured projects
+## `$ featured-projects`
 
-| Project | What it does | Stack | Links |
-| --- | --- | --- | --- |
-| **MentorLagbe** | Tuition and mentorship platform: tutors post batches, students apply and track status, admins moderate listings. Role-based access and Stripe-powered Pro plans. | Next.js, TypeScript, Express, MongoDB, Stripe | [Live](https://mentorlagbe-client-shahed.vercel.app/) · [Client](https://github.com/abdullah-al-shahed/mentorlagbe-client) · [Server](https://github.com/abdullah-al-shahed/mentorlagbe-server) |
-| **BookNook** | Online library management: browse, borrow, and return books with automatic inventory updates and borrowing history. | Next.js, Express, MongoDB, Better Auth | [Live](https://booknook-client-amber.vercel.app/) · [Client](https://github.com/abdullah-al-shahed/booknook-client) · [Server](https://github.com/abdullah-al-shahed/booknook-server) |
-| **BazarDor** | Daily commodity price tracker with category filters, Bengali numeral sorting, and a live price ticker. | Next.js, Tailwind CSS, DaisyUI, Better Auth | [Live](https://bazar-dor-mauve-beta.vercel.app/) · [Code](https://github.com/abdullah-al-shahed/bazar-dor) |
-| **FitLog** | Dark-themed workout planner with a daily five-lift cap, saved workouts, and live metrics. | Next.js, Tailwind CSS | [Live](https://assignment-6-fit-log-alpha.vercel.app/) · [Code](https://github.com/abdullah-al-shahed/assignment-6-fit-log) |
+### 01. MentorLagbe
 
-### 📱 Android app
+**Smart Tuition & Mentorship Platform**
 
-**DocFuse**: an Android app that simplifies and optimizes document management.
+A platform connecting students with tutors through tuition listings, applications, role-based dashboards and subscription features.
 
-[![Get it on Google Play](https://img.shields.io/badge/Google_Play-Download_DocFuse-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.shahed.docfuse&hl=en)
+<div align="center">
+  <img src="./assets/projects/mentorlagbe.png" width="90%" alt="MentorLagbe Platform Screenshot" />
+</div>
+
+- Tutor and student workflows with application management.
+- Role-based authentication and authorization.
+- Stripe-powered Pro subscription system.
+- Admin dashboard for moderation and management.
+
+**Stack:** Next.js · TypeScript · Express.js · MongoDB · Stripe
+
+[🌐 Live Demo](https://mentorlagbe-client-shahed.vercel.app/) · [GitHub Client](https://github.com/abdullah-al-shahed/mentorlagbe-client) · [GitHub Server](https://github.com/abdullah-al-shahed/mentorlagbe-server)
+
+### 02. BookNook
+
+**Online Library Management System**
+
+A full-stack library application for exploring books, borrowing titles and managing inventory.
+
+<div align="center">
+  <img src="./assets/projects/booknook.png" width="90%" alt="BookNook Library Screenshot" />
+</div>
+
+- Dynamic book catalog with sorting and filtering.
+- Authentication and protected user features.
+- Borrowing history and inventory management.
+- REST API powered by Express.js and MongoDB.
+
+**Stack:** Next.js · Express.js · MongoDB · Better Auth
+
+[🌐 Live Demo](https://booknook-client-amber.vercel.app/) · [GitHub Client](https://github.com/abdullah-al-shahed/booknook-client) · [GitHub Server](https://github.com/abdullah-al-shahed/booknook-server)
+
+### 03. BazarDor (বাজার দর)
+
+**Daily Commodity Price Tracker**
+
+A web application designed to make tracking daily commodity prices easier.
+
+<div align="center">
+  <img src="./assets/projects/bazardor.png" width="90%" alt="BazarDor Price Tracker Screenshot" />
+</div>
+
+- Product categories and filtering.
+- Bengali numeral price sorting.
+- Live price ticker.
+- Responsive user interface.
+
+**Stack:** Next.js · Tailwind CSS · DaisyUI · Better Auth
+
+[🌐 Live Demo](https://bazar-dor-mauve-beta.vercel.app/) · [GitHub Repository](https://github.com/abdullah-al-shahed/bazar-dor)
+
+### 04. FitLog
+
+**Workout Planning Application**
+
+A dark-themed workout planner with saved workouts, daily exercise limits and live metrics.
+
+<div align="center">
+  <img src="./assets/projects/fit-log.png" width="90%" alt="FitLog Workout Planner Screenshot" />
+</div>
+
+**Stack:** Next.js · Tailwind CSS
+
+[🌐 Live Demo](https://assignment-6-fit-log-alpha.vercel.app/) · [GitHub Repository](https://github.com/abdullah-al-shahed/assignment-6-fit-log)
 
 ---
 
-## 🌱 Currently
+## `$ beyond_the_web`
 
-- Building more full-stack projects with Next.js, Express, and MongoDB
-- Going deeper into TypeScript and the React ecosystem
-- Improving how I write, structure, and test production-ready code
+### 📱 DocFuse — Android Application
+
+An Android application focused on offline PDF tools, document scanning and document management.
+
+**Built with:** Java · XML · Android SDK
+
+<a href="https://play.google.com/store/apps/details?id=com.shahed.docfuse&hl=en"><img src="https://img.shields.io/badge/Google%20Play-Get%20DocFuse-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get DocFuse on Google Play" /></a>
 
 ---
 
-## 📫 Let's connect
-
-I'm open to junior full-stack and frontend roles. The fastest way to reach me is email.
-
-- 📧 [alshahed.dev@gmail.com](mailto:alshahed.dev@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/md-abdullah-al-shahed/)
-- 🌐 [Portfolio](https://abdullahalshahed.vercel.app)
+## `$ github-stats`
 
 <div align="center">
 
-<sub>Thanks for stopping by ⭐</sub>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullah-al-shahed&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=abdullah-al-shahed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullah-al-shahed&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</div>
+
+---
+
+## `$ currently_focusing_on`
+
+- Building full-stack applications with Next.js and Express.js.
+- Strengthening TypeScript fundamentals.
+- Learning software testing and clean architecture.
+- Improving problem-solving and backend development skills.
+
+---
+
+<div align="center">
+
+### Let's build something meaningful together.
+
+**Have an idea or an opportunity? Let's connect!**
+
+<a href="mailto:alshahed.dev@gmail.com">Email</a> ·
+<a href="https://www.linkedin.com/in/md-abdullah-al-shahed/">LinkedIn</a> ·
+<a href="https://abdullahalshahed.vercel.app">Portfolio</a>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0F172A&height=100&section=footer" width="100%" alt="Footer Banner" />
 
 </div>
