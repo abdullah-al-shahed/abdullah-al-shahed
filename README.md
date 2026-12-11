@@ -139,13 +139,9 @@ An Android application focused on offline PDF tools, document scanning and docum
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullah-al-shahed&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img width="49%" src="./github-metrics.svg" alt="GitHub Stats" />
 
 <img width="49%" src="https://streak-stats.demolab.com?user=abdullah-al-shahed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullah-al-shahed&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
 
