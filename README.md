@@ -141,6 +141,8 @@ An Android application focused on offline PDF tools, document scanning and docum
 
 <img width="49%" src="./github-metrics.svg" alt="GitHub Stats" />
 
+<br/><br/>
+
 <img width="49%" src="https://streak-stats.demolab.com?user=abdullah-al-shahed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
