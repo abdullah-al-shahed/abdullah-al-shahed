@@ -62,7 +62,34 @@ I build modern, responsive web applications using JavaScript, React, Next.js and
 
 ## `$ featured-projects`
 
-### 01. MentorLagbe
+### 01. PixelMart
+
+**Multi-Vendor Digital Products Marketplace**
+
+A full-stack marketplace where creators can sell digital products such as UI kits, templates, source code, graphics, e-books, and presentations. Buyers can discover products, get AI-powered recommendations, purchase securely, and download their products.
+<div align="center">
+  <img src="./assets/projects/home.png" width="100%" alt="PixelMart Digital Marketplace Screenshot" />
+  <br />
+  <img src="./assets/projects/details.png" width="49.5%" alt="PixelMart Features Screenshot" />
+  <img src="./assets/projects/admin-dashboard.png" width="49.5%" alt="PixelMart Admin Dashboard Screenshot" />
+</div>
+
+
+**Key Features**
+
+- Multi-role authentication with Buyer, Seller, and Admin dashboards.
+- Product discovery with server-side search, filtering, sorting, and pagination.
+- AI-powered product recommendations using Gemini.
+- Stripe checkout, payment verification, and order management.
+- Seller applications, product management, and sales analytics.
+- Admin product moderation, user management, and review moderation.
+- Secure digital file uploads and signed downloads using Supabase Storage.
+
+**Tech Stack:** Next.js · React · TypeScript · Tailwind CSS · Express.js · Node.js · MongoDB · Better Auth · Stripe · Supabase · Gemini
+
+[🌐 Live Demo](https://pixelmart-shope.vercel.app) · [GitHub Client](https://github.com/abdullah-al-shahed/PixelMart) · [GitHub Server](https://github.com/abdullah-al-shahed/pixelmart-server)
+
+### 02. MentorLagbe
 
 **Smart Tuition & Mentorship Platform**
 
@@ -85,7 +112,7 @@ A platform connecting students with tutors through tuition listings, application
 
 ---
 
-### 02. BookNook
+### 03. BookNook
 
 **Online Library Management System**
 
@@ -108,7 +135,7 @@ A full-stack library application for exploring books, borrowing titles and manag
 
 ---
 
-### 03. BazarDor (বাজার দর)
+### 04. BazarDor (বাজার দর)
 
 **Daily Commodity Price Tracker**
 
@@ -131,7 +158,7 @@ A web application designed to make tracking daily commodity prices easier.
 
 ---
 
-### 04. FitLog
+### 05. FitLog
 
 **Workout Planning Application**
 
